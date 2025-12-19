@@ -1,7 +1,5 @@
 # DeepLearning4WoundSegmentation
 
-# Wound-AI-Deep-Learning-for-Chronic-Wound-Detection-and-Segmentation
-
 **TRAINING folder**:<br>
 
 The TRAINING directory contains MATLAB scripts used to train all segmentation networks (DeepLabV3+, SegNet and U-Net) for
