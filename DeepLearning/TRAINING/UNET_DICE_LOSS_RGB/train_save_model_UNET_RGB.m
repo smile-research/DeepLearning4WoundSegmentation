@@ -4,7 +4,7 @@ rootFolder='D:/DeepLearning';  %%OWN PATH
 numFolds=10;
 classNames=["background","wound"];
 labelIDs=[1 2];
-inputSize=[128 128 3];
+inputSize=[224 224 3];
 maxEpochs=50;
 initialLearnRate=1e-4;
 
