@@ -27,7 +27,7 @@ end
 numFolds=10;
 classNames=["background","wound"];
 labelIDs=[1,2];
-inputSize=[128,128,3];
+inputSize=[224,224,3];
 
 for foldNum=1:numFolds
 fprintf('\nEvaluating model for Fold %d...\n',foldNum);
